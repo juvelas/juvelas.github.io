@@ -30,9 +30,11 @@ image:
 
 ## 2026
 
+108 Pérez-Mendoza, H.A., __Velasco, J.A__., Garrido-Garduño, T., Escalera-Sánchez, V., Martínez-Martínez, A.H., Hernández-Herrera, C.I., Canales-Gordillo, B., Díaz-Ortega, I.E., Solis-Sotelo, M.E., Figueroa-Huitrón, R., & Prieto-Torres, D.A. 2027. Herpetofauna of Mesoamerica: Patterns of distribution, diversity, and conservation status. In T. Pullaiah & I. Pisanty (Eds.), Biodiversity hotspot of Mesoamerica (pp. 293–330). Apple Academic Press. [https://appleacademicpress.com/biodiversity-hotspot-of-mesoamerica-/9781779646897](https://appleacademicpress.com/biodiversity-hotspot-of-mesoamerica-/9781779646897)
+
 107 Tepos-Ramírez, M., __Velasco, J.A__., Reynoso, V.H. 2026. Disparity and macroevolutionary landscape of the lizard skull structure. Royal Society Open Science. Aceptado. 
 
-106 Rodríguez-Rodríguez, J.D., Villalobos, F., González-Voyer, A. & __Velasco, J.A__* 2026. Macroevolution of body size and sexual size dimorphism across lizards: distinct evolutionary patterns between the sexes. Evolution. Aceptado. *corresponding author
+106 Rodríguez-Rodríguez, J.D., Villalobos, F., González-Voyer, A. & __Velasco, J.A__* 2026. Macroevolution of body size and sexual size dimorphism across lizards: distinct evolutionary patterns between the sexes. Evolution qp205 [https://doi.org/10.1093/evolut/qpag205](https://doi.org/10.1093/evolut/qpag205)
 
 105 García-Rodríguez, A., Umhauer, D., Araya-Salas, M., Omer, A., Lenzner, B., Schertler, A., Seebens, H., __Velasco, J.A__, Gallardo, B., Capinha, C., Stefan, D. & Essl, F. 2026. A dataset of records of alien vertebrates in mountains of the World. Scientific Data 4-11-2026 [https://www.nature.com/articles/s41597-026-08551-y](https://www.nature.com/articles/s41597-026-08551-y)
 
